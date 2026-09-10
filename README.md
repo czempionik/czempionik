@@ -119,8 +119,8 @@ me.say_hi()
 
 ## Aktualnie się uczę
 
-| Temat | Status |
-|:------|:------:|
+| Temat |
+|:------|
 | Analiza Big Data — studia
 | Python — analiza danych, automatyzacja
 |SQL — zapytania, bazy danych 
