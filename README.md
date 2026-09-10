@@ -1,16 +1,20 @@
-## Hi there 👋
+class MikolajOwczarczyk:
+    def __init__(self):
+        self.name = "Mikołaj Owczarczyk"
+        self.role = "Big Data Analysis Student"
+        self.location = "Poland 🇵🇱"
+        self.education = "Analiza Big Data"
+        self.interests = [
+            "Data Analysis",
+            "Data Visualization",
+            "Machine Learning",
+            "Graphic Design"
+        ]
+        self.currently_learning = ["Python", "SQL", "Pandas", "Data Pipelines"]
+        self.fun_fact = "Łączę analityczne myślenie z artystycznym okiem"
+    
+    def say_hi(self):
+        print("Cześć! Zamieniam surowe dane w cenne informacje!")
 
-<!--
-**czempionik/czempionik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+me = MikolajOwczarczyk()
+me.say_hi()
