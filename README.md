@@ -3,7 +3,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=220&section=header&text=Mikołaj%20Owczarczyk&fontSize=42&fontColor=58a6ff&fontAlignY=35&desc=Big%20Data%20Analysis%20Student%20%7C%20Poland%20🇵🇱&descSize=18&descColor=8b949e&descAlignY=55&animation=fadeIn"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=80&lines=Turning+raw+data+into+insights+📊;Python+%7C+SQL+%7C+Data+Analysis+🐍;Student+of+Big+Data+Analytics+🎓" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=80&lines=Turning+raw+data+into+insights+;Python+%7C+SQL+%7C+Data+Analysis+;Student+of+Big+Data+Analytics+" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -15,7 +15,7 @@
 
 ---
 
-## 🧑‍💻 O mnie
+## O mnie
 
 ```python
 class MikolajOwczarczyk:
@@ -32,7 +32,7 @@ class MikolajOwczarczyk:
             "Graphic Design",
         ]
         self.currently_learning = ["Python", "SQL", "Pandas", "Data Pipelines"]
-        self.fun_fact = "Łączę analityczne myślenie z artystycznym okiem 🎨📊"
+        self.fun_fact = "Łączę analityczne myślenie z artystycznym okiem"
 
     def say_hi(self):
         print("Cześć! Zamieniam surowe dane w cenne informacje!")
@@ -44,7 +44,7 @@ me.say_hi()
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -84,7 +84,7 @@ me.say_hi()
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=czempionik&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9&ring_color=1f6feb" />
@@ -99,7 +99,7 @@ me.say_hi()
 
 ---
 
-## 🗂️ Wyróżnione projekty
+## Wyróżnione projekty
 
 <div align="center">
 
@@ -109,28 +109,28 @@ me.say_hi()
 
 </div>
 
-> 💡 **Planuję tutaj:**
-> - 📊 Projekt EDA (Exploratory Data Analysis) na danych z Kaggle
-> - 🐍 Skrypty Python do automatyzacji i analizy danych
-> - 🗄️ Zapytania SQL i modelowanie baz danych
-> - 📈 Interaktywne wizualizacje danych
+>  **Planuję tutaj:**
+> - Projekt EDA (Exploratory Data Analysis) na danych z Kaggle
+> - Skrypty Python do automatyzacji i analizy danych
+> - Zapytania SQL i modelowanie baz danych
+> - Interaktywne wizualizacje danych
 
 ---
 
-## 🌱 Aktualnie się uczę
+## Aktualnie się uczę
 
 | Temat | Status |
 |:------|:------:|
-| 📚 Analiza Big Data — studia | 🔄 W trakcie |
-| 🐍 Python — analiza danych, automatyzacja | 🔄 W trakcie |
-| 🗄️ SQL — zapytania, bazy danych | 🔄 W trakcie |
-| 📊 Pandas / NumPy — przetwarzanie danych | 🌱 Nauka |
-| 📈 Matplotlib / Seaborn — wizualizacja | 🌱 Nauka |
-| 🤖 Machine Learning — podstawy | 📋 W planach |
+| Analiza Big Data — studia
+| Python — analiza danych, automatyzacja
+|SQL — zapytania, bazy danych 
+| Pandas / NumPy — przetwarzanie danych 
+| Matplotlib / Seaborn — wizualizacja 
+| Machine Learning — podstawy 
 
 ---
 
-## 📬 Kontakt
+## Kontakt
 
 <div align="center">
 
@@ -156,6 +156,6 @@ me.say_hi()
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=120&section=footer"/>
 
-*⭐ From [czempionik](https://github.com/czempionik) — transforming data into stories*
+*From [czempionik](https://github.com/czempionik) — transforming data into passion*
 
 </div>
